@@ -54,3 +54,13 @@ mozilo.de/forum/index.php?action=media;sa=item;in=222
 #### Sprachen
 - Frontend: Deutsch, Englisch
 - Backend: Deutsch, Englisch
+
+---
+
+Falls dir dieses Template gefällt — ich freue mich immer über eine kleine Unterstützung:
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/devmount" target="_blank">
+  <img alt="Spendiere mir einen Kaffee" title="Spendiere mir einen Kaffee" src="https://user-images.githubusercontent.com/5441654/44213163-60a91100-a16d-11e8-9d5d-7d862cae7b7c.png">
+  </a>
+</p>
